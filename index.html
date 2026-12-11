@@ -1,86 +1,71 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SammenKoblet – Konsulentydelser</title>
-  <meta name="description" content="SammenKoblet hjælper virksomheder med at skabe forbindelser, vækst og klarhed gennem skræddersyet konsulentrådgivning." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11181d">
+  <title>SammenKoblet — Power Platform &amp; Dynamics 365</title>
+  <meta name="description" content="SammenKoblet hjælper med Power Apps, automatisering, Dynamics 365 og integrationer. Rådgivning og udvikling med fokus på jeres forretning.">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#indhold">Gå til indhold</a>
   <header class="site-header">
     <div class="container header-inner">
-      <span class="logo">SammenKoblet</span>
-      <nav>
-        <a href="#om">Om</a>
-        <a href="#ydelser">Ydelser</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
+      <a class="logo" href="#top" aria-label="SammenKoblet — til toppen"><span class="mark" aria-hidden="true">⌁</span> SammenKoblet</a>
+      <nav aria-label="Hovedmenu"><a href="#ydelser">Ydelser</a><a href="#om">Om</a><a class="nav-contact" href="#kontakt">Lad os tale <span aria-hidden="true">↗</span></a></nav>
     </div>
   </header>
-
-  <section class="hero">
-    <div class="dune-art" aria-hidden="true">
-      <svg viewBox="0 0 1600 500" preserveAspectRatio="none">
-        <path d="M0,350 C300,250 500,420 800,330 C1100,240 1350,400 1600,320 L1600,500 L0,500 Z" fill="#e7c08f" opacity="0.9"/>
-        <path d="M0,400 C250,330 550,460 850,380 C1150,300 1400,440 1600,390 L1600,500 L0,500 Z" fill="#d9a76b"/>
-        <path d="M0,440 C300,400 600,480 900,430 C1200,380 1450,470 1600,440 L1600,500 L0,500 Z" fill="#c38a4f"/>
-      </svg>
-    </div>
-    <div class="container hero-inner">
-      <h1>Vi kobler mennesker, idéer og resultater sammen</h1>
-      <p class="hero-sub">SammenKoblet er en konsulentvirksomhed, der hjælper din organisation med at navigere forandring og skabe bæredygtig vækst.</p>
-      <a class="cta" href="#kontakt">Book en uforpligtende samtale</a>
-    </div>
-  </section>
-
-  <section id="om" class="section">
-    <div class="container">
-      <h2>Om SammenKoblet</h2>
-      <p>Vi er en lille, fokuseret konsulentvirksomhed med stor erfaring i strategi, organisationsudvikling og digital transformation. Vores styrke er at skabe tydelige forbindelser mellem mennesker, mål og metoder — så I kan nå jeres resultater hurtigere og mere solidt.</p>
-    </div>
-  </section>
-
-  <section id="ydelser" class="section section-alt">
-    <div class="container">
-      <h2>Ydelser</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Strategi</h3>
-          <p>Vi hjælper med at sætte retning og prioritere, så I bruger kræfterne de rigtige steder.</p>
-        </div>
-        <div class="card">
-          <h3>Organisation</h3>
-          <p>Vi styrker samarbejde og struktur, så teams og afdelinger spiller bedre sammen.</p>
-        </div>
-        <div class="card">
-          <h3>Digital udvikling</h3>
-          <p>Vi rådgiver om digitale løsninger, der understøtter jeres forretning — ikke omvendt.</p>
-        </div>
+  <main id="indhold">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="landscape" aria-hidden="true">
+        <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11181d"/><stop offset="1" stop-color="#54616a"/></linearGradient>
+            <linearGradient id="ridge" x2=".3" y2="1"><stop stop-color="#91a2a8"/><stop offset=".35" stop-color="#43545e"/><stop offset="1" stop-color="#1b2b35"/></linearGradient>
+            <linearGradient id="front" x2=".6" y2="1"><stop stop-color="#536773"/><stop offset=".5" stop-color="#263b49"/><stop offset="1" stop-color="#11181d"/></linearGradient>
+            <radialGradient id="moon"><stop stop-color="#c9d2d3"/><stop offset="1" stop-color="#95a7ae"/></radialGradient>
+          </defs>
+          <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+          <circle cx="1190" cy="220" r="77" fill="url(#moon)" opacity=".55"/>
+          <path d="M0 720Q480 680 970 445Q1260 345 1600 540V900H0Z" fill="url(#ridge)"/>
+          <path d="M0 720Q480 680 970 445Q1260 345 1600 540" fill="none" stroke="#adbec4" stroke-opacity=".35"/>
+          <path d="M0 590Q410 480 820 700Q1240 900 1600 620V900H0Z" fill="url(#front)"/>
+          <path d="M0 590Q410 480 820 700" fill="none" stroke="#90a5b0" stroke-opacity=".3"/>
+          <path d="M0 850Q600 685 1600 850V900H0Z" fill="#11181d" opacity=".55"/>
+        </svg>
       </div>
-    </div>
-  </section>
-
-  <section id="kontakt" class="section">
-    <div class="container">
-      <h2>Kontakt</h2>
-      <p>Skriv til os, så tager vi en snak om, hvordan vi kan hjælpe jer videre.</p>
-      <p>
-        <strong>E-mail:</strong> <a href="mailto:kontakt@sammenkoblet.dk">kontakt@sammenkoblet.dk</a><br />
-        <strong>Telefon:</strong> <a href="tel:+4500000000">+45 00 00 00 00</a>
-      </p>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year"></span> SammenKoblet. Alle rettigheder forbeholdes.</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="tiny-line"></span> Forretning. Teknologi. Sammenkoblet.</p>
+        <h1 id="hero-title">Få systemerne<br>til at arbejde<br><em>sammen.</em></h1>
+        <p class="intro">Apps, automatisering og integrationer, der forbinder jeres data og gør hverdagen enklere.</p>
+        <a class="button" href="#kontakt">Lad os tale om jeres løsning <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="container hero-bottom"><span>Microsoft Power Platform &amp; Dynamics 365</span><a href="#ydelser">Se mulighederne <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section id="ydelser" class="section container">
+      <div class="section-heading"><p class="eyebrow">01 / Det kan jeg hjælpe med</p><h2>Fra manuelle omveje<br>til digitale løsninger.</h2></div>
+      <div class="services">
+        <article><span class="number">01</span><h3>Apps &amp; forretningssystemer</h3><p>Power Apps og Dynamics 365, tilpasset de mennesker og processer, der skal bruge dem. Fra en enkel registreringsapp til videreudvikling af jeres CRM.</p><p class="tech">Power Apps · Dynamics 365 · Dataverse</p></article>
+        <article><span class="number">02</span><h3>Automatisering &amp; integration</h3><p>Færre gentagne indtastninger og bedre sammenhæng mellem systemerne. Jeg udvikler flows og integrationer med fokus på data, fejlhåndtering og vedligeholdelse.</p><p class="tech">Power Automate · REST API · C# / .NET</p></article>
+        <article><span class="number">03</span><h3>Overblik &amp; retning</h3><p>Få gennemgået en eksisterende løsning, skabt struktur på jeres Power Platform eller afprøvet en AI-agent på en konkret opgave med jeres data.</p><p class="tech">Governance · Power BI · Copilot Studio</p></article>
+      </div>
+    </section>
+    <section id="om" class="about section">
+      <div class="container about-grid">
+        <div><p class="eyebrow">02 / Mennesket bag</p><h2>Én samarbejdspartner.<br>Fra dialog til kode.</h2></div>
+        <div class="about-copy"><p class="lead">Med SammenKoblet hjælper jeg virksomheder med at få forretning og teknologi til at hænge sammen.</p><p>Min erfaring spænder over apps, automatisering og integrationer på Microsoft-platformen samt rådgivning om governance. Jeg arbejder både med nye løsninger og med at gøre eksisterende løsninger mere stabile og brugbare.</p><p>Du samarbejder direkte med den, der sætter sig ind i opgaven og udvikler løsningen.</p><div class="signature"><span class="signature-line"></span><span>SammenKoblet<br><small>Rådgivning &amp; udvikling</small></span></div></div>
+      </div>
+    </section>
+    <section class="section container approach" aria-labelledby="approach-title">
+      <p class="eyebrow">03 / Samarbejdet</p><h2 id="approach-title">En klar vej frem.</h2>
+      <ol class="steps"><li><h3>Forstå opgaven</h3><p>Vi starter med jeres arbejdsgange, behov og de systemer, I allerede har.</p></li><li><h3>Byg det væsentlige</h3><p>Vi afgrænser løsningen og udvikler den i overskuelige skridt med løbende feedback.</p></li><li><h3>Gør den til jeres</h3><p>Vi tester løsningen og sørger for dokumentation og en fælles forståelse af næste skridt.</p></li></ol>
+    </section>
+    <section id="kontakt" class="contact">
+      <div class="container contact-inner"><p class="eyebrow">04 / Lad os tage den første snak</p><h2>Hvad skal<br>hænge bedre sammen?</h2><p>Fortæl kort om jeres udfordring. Så finder vi ud af,<br class="desktop-break"> om jeg er den rette til at hjælpe.</p><a class="email" href="mailto:kontakt@sammenkoblet.dk">kontakt@sammenkoblet.dk <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="container footer"><a class="logo" href="#top">SammenKoblet</a><p>Forretning og teknologi. Sammen.</p><a href="#top">Til toppen ↑</a></footer>
 </body>
 </html>
