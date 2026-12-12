@@ -1,71 +1,200 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11181d">
-  <title>SammenKoblet — Power Platform &amp; Dynamics 365</title>
-  <meta name="description" content="SammenKoblet hjælper med Power Apps, automatisering, Dynamics 365 og integrationer. Rådgivning og udvikling med fokus på jeres forretning.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SammenKoblet – Teknisk rådgivning og udvikling</title>
+  <meta name="description" content="SammenKoblet hjælper virksomheder med teknisk rådgivning og softwareudvikling: integrationer, automatisering og løsninger på Microsoft Power Platform og Azure." />
+  <meta name="theme-color" content="#11181d" />
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body id="top">
-  <a class="skip-link" href="#indhold">Gå til indhold</a>
+<body>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="SammenKoblet — til toppen"><span class="mark" aria-hidden="true">⌁</span> SammenKoblet</a>
-      <nav aria-label="Hovedmenu"><a href="#ydelser">Ydelser</a><a href="#om">Om</a><a class="nav-contact" href="#kontakt">Lad os tale <span aria-hidden="true">↗</span></a></nav>
+    <div class="pill">
+      <a class="logo" href="#top">SammenKoblet</a>
+      <nav>
+        <a href="#om">Om</a>
+        <a href="#ydelser">Ydelser</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="pill-cta" href="#kontakt">Book samtale</a>
     </div>
   </header>
-  <main id="indhold">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="landscape" aria-hidden="true">
-        <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11181d"/><stop offset="1" stop-color="#54616a"/></linearGradient>
-            <linearGradient id="ridge" x2=".3" y2="1"><stop stop-color="#91a2a8"/><stop offset=".35" stop-color="#43545e"/><stop offset="1" stop-color="#1b2b35"/></linearGradient>
-            <linearGradient id="front" x2=".6" y2="1"><stop stop-color="#536773"/><stop offset=".5" stop-color="#263b49"/><stop offset="1" stop-color="#11181d"/></linearGradient>
-            <radialGradient id="moon"><stop stop-color="#c9d2d3"/><stop offset="1" stop-color="#95a7ae"/></radialGradient>
-          </defs>
-          <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
-          <circle cx="1190" cy="220" r="77" fill="url(#moon)" opacity=".55"/>
-          <path d="M0 720Q480 680 970 445Q1260 345 1600 540V900H0Z" fill="url(#ridge)"/>
-          <path d="M0 720Q480 680 970 445Q1260 345 1600 540" fill="none" stroke="#adbec4" stroke-opacity=".35"/>
-          <path d="M0 590Q410 480 820 700Q1240 900 1600 620V900H0Z" fill="url(#front)"/>
-          <path d="M0 590Q410 480 820 700" fill="none" stroke="#90a5b0" stroke-opacity=".3"/>
-          <path d="M0 850Q600 685 1600 850V900H0Z" fill="#11181d" opacity=".55"/>
-        </svg>
+
+  <section class="hero" id="top">
+    <div class="stage">
+    <div class="dunes" aria-hidden="true">
+      <img class="sheet layer scrub" style="--z:1.12" src="art/diagram-back.svg" alt="" width="2400" height="1350" fetchpriority="high" decoding="async">
+      <img class="sheet layer scrub" style="--z:1.7" src="art/diagram-mid.svg" alt="" width="2400" height="1350" decoding="async">
+      <img class="sheet layer scrub" style="--z:2.6" src="art/diagram-near.svg" alt="" width="2400" height="1350" decoding="async">
+    </div>
+
+    <div class="dusk scrub" aria-hidden="true"></div>
+
+    <div class="deep" aria-hidden="true">
+      <img class="sheet scrub deep-a" src="art/diagram-deep-a.svg" alt="" width="2400" height="1350" decoding="async">
+      <img class="sheet scrub deep-b" src="art/diagram-deep-b.svg" alt="" width="2400" height="1350" decoding="async">
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="hero-inner scrub">
+      <p class="eyebrow">Teknisk rådgivning &amp; udvikling</p>
+      <h1>Vi kobler <em>mennesker</em>, idéer og resultater <em>sammen</em></h1>
+      <p class="intro">Teknisk rådgivning og softwareudvikling — skabt til at holde, også når kravene skifter.</p>
+      <a class="cta" href="#kontakt">Book en uforpligtende samtale <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    </div>
+
+    <div class="scene-copy">
+      <div class="scene-text scrub">
+        <p class="kicker">Om os</p>
+        <h2 class="statement">Vi skaber <em>retning</em> i åbent landskab — og effektiviserer arbejdsgange undervejs.</h2>
       </div>
-      <div class="container hero-content">
-        <p class="eyebrow"><span class="tiny-line"></span> Forretning. Teknologi. Sammenkoblet.</p>
-        <h1 id="hero-title">Få systemerne<br>til at arbejde<br><em>sammen.</em></h1>
-        <p class="intro">Apps, automatisering og integrationer, der forbinder jeres data og gør hverdagen enklere.</p>
-        <a class="button" href="#kontakt">Lad os tale om jeres løsning <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section id="om" class="section">
+    <div class="wrap about-grid">
+      <p class="kicker reveal">Sådan arbejder vi</p>
+      <p class="lead big reveal">Vi er en lille, fokuseret konsulentvirksomhed med erfaring i softwareudvikling, integrationer og teknisk rådgivning. Vores styrke er at forbinde systemer, data og mennesker — så I kan nå jeres resultater hurtigere og mere solidt.</p>
+    </div>
+
+    <div class="wrap steps">
+      <article class="step reveal">
+        <div class="step-head">
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="11"/><path d="M28.5 28.5 L40 40"/><path d="M15 20 H25 M20 15 V25"/></svg>
+          <span class="num">01</span>
+        </div>
+        <h3>Forstå</h3>
+        <p>Vi kortlægger jeres systemer, processer og behov — og hvor I vil hen.</p>
+        <ul class="chips"><li>Analyse</li><li>Workshop</li><li>Arkitektur</li></ul>
+      </article>
+      <article class="step reveal" style="--d:.1s">
+        <div class="step-head">
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="4" y="6" width="16" height="16" rx="3"/><rect x="28" y="26" width="16" height="16" rx="3"/><path d="M20 14 H36 V26"/><circle cx="36" cy="14" r="2.4"/></svg>
+          <span class="num">02</span>
+        </div>
+        <h3>Forbinde</h3>
+        <p>Vi bygger løsningen og kobler systemer, data og mennesker sammen i én fælles retning.</p>
+        <ul class="chips"><li>API</li><li>Integration</li><li>Automatisering</li></ul>
+      </article>
+      <article class="step reveal" style="--d:.2s">
+        <div class="step-head">
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 36 V10"/><path d="M13 21 L24 10 L35 21"/><path d="M9 41 H39"/></svg>
+          <span class="num">03</span>
+        </div>
+        <h3>Forandre</h3>
+        <p>Vi tester, udruller og følger op, så ændringerne bliver til varige resultater.</p>
+        <ul class="chips"><li>Test</li><li>Udrulning</li><li>Dokumentation</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="ydelser" class="section section-alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Teknisk <em>rådgivning</em><br>og udvikling</h2>
+        <p class="kicker">Ydelser — det kan vi hjælpe med</p>
       </div>
-      <div class="container hero-bottom"><span>Microsoft Power Platform &amp; Dynamics 365</span><a href="#ydelser">Se mulighederne <span aria-hidden="true">↓</span></a></div>
-    </section>
-    <section id="ydelser" class="section container">
-      <div class="section-heading"><p class="eyebrow">01 / Det kan jeg hjælpe med</p><h2>Fra manuelle omveje<br>til digitale løsninger.</h2></div>
-      <div class="services">
-        <article><span class="number">01</span><h3>Apps &amp; forretningssystemer</h3><p>Power Apps og Dynamics 365, tilpasset de mennesker og processer, der skal bruge dem. Fra en enkel registreringsapp til videreudvikling af jeres CRM.</p><p class="tech">Power Apps · Dynamics 365 · Dataverse</p></article>
-        <article><span class="number">02</span><h3>Automatisering &amp; integration</h3><p>Færre gentagne indtastninger og bedre sammenhæng mellem systemerne. Jeg udvikler flows og integrationer med fokus på data, fejlhåndtering og vedligeholdelse.</p><p class="tech">Power Automate · REST API · C# / .NET</p></article>
-        <article><span class="number">03</span><h3>Overblik &amp; retning</h3><p>Få gennemgået en eksisterende løsning, skabt struktur på jeres Power Platform eller afprøvet en AI-agent på en konkret opgave med jeres data.</p><p class="tech">Governance · Power BI · Copilot Studio</p></article>
-      </div>
-    </section>
-    <section id="om" class="about section">
-      <div class="container about-grid">
-        <div><p class="eyebrow">02 / Mennesket bag</p><h2>Én samarbejdspartner.<br>Fra dialog til kode.</h2></div>
-        <div class="about-copy"><p class="lead">Med SammenKoblet hjælper jeg virksomheder med at få forretning og teknologi til at hænge sammen.</p><p>Min erfaring spænder over apps, automatisering og integrationer på Microsoft-platformen samt rådgivning om governance. Jeg arbejder både med nye løsninger og med at gøre eksisterende løsninger mere stabile og brugbare.</p><p>Du samarbejder direkte med den, der sætter sig ind i opgaven og udvikler løsningen.</p><div class="signature"><span class="signature-line"></span><span>SammenKoblet<br><small>Rådgivning &amp; udvikling</small></span></div></div>
-      </div>
-    </section>
-    <section class="section container approach" aria-labelledby="approach-title">
-      <p class="eyebrow">03 / Samarbejdet</p><h2 id="approach-title">En klar vej frem.</h2>
-      <ol class="steps"><li><h3>Forstå opgaven</h3><p>Vi starter med jeres arbejdsgange, behov og de systemer, I allerede har.</p></li><li><h3>Byg det væsentlige</h3><p>Vi afgrænser løsningen og udvikler den i overskuelige skridt med løbende feedback.</p></li><li><h3>Gør den til jeres</h3><p>Vi tester løsningen og sørger for dokumentation og en fælles forståelse af næste skridt.</p></li></ol>
-    </section>
-    <section id="kontakt" class="contact">
-      <div class="container contact-inner"><p class="eyebrow">04 / Lad os tage den første snak</p><h2>Hvad skal<br>hænge bedre sammen?</h2><p>Fortæl kort om jeres udfordring. Så finder vi ud af,<br class="desktop-break"> om jeg er den rette til at hjælpe.</p><a class="email" href="mailto:kontakt@sammenkoblet.dk">kontakt@sammenkoblet.dk <span aria-hidden="true">↗</span></a></div>
-    </section>
-  </main>
-  <footer class="container footer"><a class="logo" href="#top">SammenKoblet</a><p>Forretning og teknologi. Sammen.</p><a href="#top">Til toppen ↑</a></footer>
+      <ol class="rows">
+        <li class="row reveal">
+          <span class="num">01</span>
+          <h3>Teknisk rådgivning</h3>
+          <div>
+            <p>Sparring og overblik over jeres systemer og integrationer. Vi gennemgår eksisterende løsninger, vælger retning og sætter struktur på arkitektur og governance.</p>
+            <p class="tech">Arkitektur · Governance · Gennemgang</p>
+          </div>
+          <span class="go" aria-hidden="true">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="num">02</span>
+          <h3>Softwareudvikling</h3>
+          <div>
+            <p>Skræddersyet software, der passer til jeres processer: apps, API'er og backend-logik, bygget til at blive vedligeholdt og videreudviklet.</p>
+            <p class="tech">C# / .NET · Azure Function · Power Apps</p>
+          </div>
+          <span class="go" aria-hidden="true">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="num">03</span>
+          <h3>Integration &amp; automatisering</h3>
+          <div>
+            <p>Færre gentagne indtastninger og bedre sammenhæng mellem systemerne. Flows og integrationer med fokus på data, fejlhåndtering og vedligeholdelse.</p>
+            <p class="tech">Power Automate · Service Bus · Dataverse</p>
+          </div>
+          <span class="go" aria-hidden="true">→</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section contact-section">
+    <svg class="divider-top" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0,0 L1200,0 L1200,64 C1050,110 900,38 720,60 C520,84 380,116 200,92 C110,80 50,62 0,52 Z"/>
+    </svg>
+    <div class="wrap contact-inner">
+      <p class="kicker reveal">Kontakt</p>
+      <h2 class="mega reveal">Lad os tage en <em>snak</em></h2>
+      <p class="lead reveal" style="--d:.1s">Skriv til os, så finder vi ud af, hvordan vi bedst kan hjælpe jer videre.</p>
+      <a class="email reveal" style="--d:.2s" href="mailto:kontakt@sammenkoblet.dk">kontakt@sammenkoblet.dk <span aria-hidden="true">↗</span></a>
+    </div>
+    <svg class="contact-dunes" viewBox="0 0 1600 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0,150 C240,90 460,170 760,120 S1220,60 1600,130 L1600,300 L0,300Z" fill="#c0cfd5"/>
+      <path d="M0,200 C300,150 520,230 820,190 S1280,150 1600,200 L1600,300 L0,300Z" fill="#8aa1ac"/>
+      <path d="M0,250 C300,215 560,270 900,245 S1340,225 1600,250 L1600,300 L0,300Z" fill="#11181d"/>
+    </svg>
+  </section>
+
+  <footer class="site-footer">
+    <p class="wordmark" aria-hidden="true">SammenKoblet</p>
+    <div class="footer-row"><span>&copy; <span id="year"></span> SammenKoblet</span><a href="#top">Til toppen ↑</a></div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const revealEls = document.querySelectorAll('.reveal');
+
+    if (!reduce) {
+      document.querySelectorAll('.step').forEach(card => {
+        card.addEventListener('pointermove', e => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+    }
+    if (reduce || !('IntersectionObserver' in window)) {
+      revealEls.forEach(el => el.classList.add('in'));
+    } else {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+      revealEls.forEach(el => io.observe(el));
+    }
+
+    const hero = document.querySelector('.hero');
+    const stage = document.querySelector('.stage');
+    if (!reduce && !CSS.supports('animation-timeline: scroll()')) {
+      const update = () => {
+        const range = hero.offsetHeight - stage.offsetHeight;
+        hero.style.setProperty('--p', Math.min(Math.max(window.scrollY / range, 0), 1));
+      };
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    }
+  </script>
 </body>
 </html>
