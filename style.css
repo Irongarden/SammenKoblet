@@ -283,13 +283,6 @@ em {
   color: var(--accent);
 }
 
-.intro {
-  max-width: 400px;
-  margin: 0 0 34px;
-  font-size: 1rem;
-  color: #c5d0d5;
-}
-
 .cta {
   display: inline-flex;
   align-items: center;
