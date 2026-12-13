@@ -3,14 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SammenKoblet – Teknisk rådgivning og udvikling</title>
-  <meta name="description" content="SammenKoblet hjælper virksomheder med teknisk rådgivning og softwareudvikling: integrationer, automatisering og løsninger på Microsoft Power Platform og Azure." />
+  <script>
+    if (location.protocol === 'http:' && location.hostname === 'sammenkoblet.dk') {
+      location.replace('https://sammenkoblet.dk' + location.pathname + location.search + location.hash);
+    }
+  </script>
+  <title>Softwareudvikling, integrationer og automatisering | SammenKoblet</title>
+  <meta name="description" content="SammenKoblet udvikler software, forbinder jeres systemer og automatiserer arbejdsgange med Microsoft Power Platform, Azure og .NET." />
+  <link rel="canonical" href="https://sammenkoblet.dk/" />
   <meta name="theme-color" content="#11181d" />
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="da_DK" />
+  <meta property="og:site_name" content="SammenKoblet" />
+  <meta property="og:url" content="https://sammenkoblet.dk/" />
+  <meta property="og:title" content="Softwareudvikling, integrationer og automatisering | SammenKoblet" />
+  <meta property="og:description" content="SammenKoblet udvikler software, forbinder jeres systemer og automatiserer arbejdsgange med Microsoft Power Platform, Azure og .NET." />
+  <meta property="og:image" content="https://sammenkoblet.dk/art/sammenkoblet.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SammenKoblet – softwareudvikling, integrationer og automatisering. Diagram over forbindelser mellem Microsoft-tjenester." />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
   <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "SammenKoblet",
+        "url": "https://sammenkoblet.dk/",
+        "inLanguage": "da",
+        "publisher": { "@id": "https://sammenkoblet.dk/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://sammenkoblet.dk/#organization",
+        "name": "SammenKoblet",
+        "url": "https://sammenkoblet.dk/",
+        "description": "Teknisk rådgivning, softwareudvikling, integrationer og automatisering med Microsoft Power Platform, Azure og .NET.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Ydelser",
+          "url": "https://sammenkoblet.dk/#ydelser",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Teknisk rådgivning" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Softwareudvikling" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Integration & automatisering" } }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -25,6 +77,7 @@
     </div>
   </header>
 
+  <main>
   <section class="hero" id="top">
     <div class="stage">
     <div class="dunes" aria-hidden="true">
@@ -36,8 +89,8 @@
     <div class="dusk scrub" aria-hidden="true"></div>
 
     <div class="deep" aria-hidden="true">
-      <img class="sheet scrub deep-a" src="art/diagram-deep-a.svg" alt="" width="2400" height="1350" decoding="async">
-      <img class="sheet scrub deep-b" src="art/diagram-deep-b.svg" alt="" width="2400" height="1350" decoding="async">
+      <img class="sheet scrub deep-a" src="art/diagram-deep-a.svg" alt="" width="2400" height="1350" decoding="async" fetchpriority="low">
+      <img class="sheet scrub deep-b" src="art/diagram-deep-b.svg" alt="" width="2400" height="1350" decoding="async" fetchpriority="low">
     </div>
     <div class="grain" aria-hidden="true"></div>
 
@@ -147,6 +200,8 @@
       <path d="M0,250 C300,215 560,270 900,245 S1340,225 1600,250 L1600,300 L0,300Z" fill="#11181d"/>
     </svg>
   </section>
+
+  </main>
 
   <footer class="site-footer">
     <p class="wordmark" aria-hidden="true">SammenKoblet</p>
